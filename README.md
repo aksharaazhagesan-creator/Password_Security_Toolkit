@@ -45,6 +45,18 @@ Run:
 ```bash
 python main.py
 ```
+## Screenshots
+
+### Password Generation
+![Password Generation 1](screenshots/generate1.png)
+
+![Password Generation 2](screenshots/generate2.png)
+
+### Password Audit
+![Password Audit](screenshots/audit.png)
+
+### Exit Screen
+![Exit Screen](screenshots/exit.png)
 
 ## Future Improvements
 
